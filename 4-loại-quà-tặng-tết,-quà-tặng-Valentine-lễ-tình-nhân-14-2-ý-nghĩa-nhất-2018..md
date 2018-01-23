@@ -8,28 +8,31 @@ Nay Kiều Hưng cũng xin gợi ý một chút về một số mặt hàng thi�
 
 - Khi bạn là một người đi làm, có thu nhập khá, luôn có nhiều bạn bè, hay phải đi công tác, gặp gỡ nhiều khách hàng, ký những hợp đồng béo bở,...nhưng thời gian lại không có nhiều cho việc đi mua sắm. Hiểu được điều ấy việc lựa chọn quà tặng thật sự là một điều khá khó khăn, luôn khiến bạn cân nhắc kỹ lưỡng. Và quà tặng Tết sẽ không thiếu những mặt hàng truyền thống sau:
 
-*** Hoa mai và hoa đào:**
+ Hoa mai và hoa đào:
 
 - Với vẻ đẹp của nàng xuân không thể nào thiếu được trong mỗi gia đình người Việt Nam, bởi vẻ đẹp của nàng luôn đem lại sự ấm cúm cho mỗi nhà, gieo vào lòng mỗi người niềm vui, niềm tin yêu, hy vọng vào năm mới An Khang Thịnh Vượng. Điểm đặc biệt, là hoa sẽ chỉ có nở vào mùa xuân trong năm, đem đến nhiều điều may mắn.
 
 ![cây mai tết](https://bopda.net/images/image_manager/cat6/cay-hoa-mai-tet-f31.jpg)
-_Cây Mai Tết_
+
+Cây Mai Tết
 
 
-*** Bánh chưng:**
+Bánh chưng:
 
 - Bánh chưng Tết là món ăn có từ thời vua Hùng. Mang một ý nghĩa vô cùng sâu sắc thể hiện được chữ hiếu của người con với cha mẹ,chính vì thế mà phong tục dùng bánh chưng làm quà biếu tặng cha mẹ cũng từ đây mà có.
 
 ![bánh chưng tết](https://bopda.net/images/image_manager/cat6/banh-chung-tet-12c.jpg)
+
 Bánh Chưng Tết
 
 
-*** Bánh mứt các loại:**
+ Bánh mứt các loại:
 
 - Bánh mứt luôn được mọi người chọn làm món dùng đãi khách trong ngày xuân bởi mứt Tết không chỉ là những món ăn chơi mà còn ấp ủ trong hương vị thơm ngon dân dã mang ý nghĩa tốt lành cho một năm mới với mọi điều viên mãn. Vì thế, cùng với bánh chưng, dưa hấu, mai vàng, khay mứt ngày Tết là một trong những điều không thể thiếu của gia đình Việt. Với hy vọng một năm mới an khang thịnh vượng và tràn ngập niềm hạnh phúc.
 
 ![bánh mứt tết](https://bopda.net/images/image_manager/cat6/banh-mut-ngay-tet-9fe.jpg)
-Bánh Mứt Tết
+
+**Bánh Mứt Tết**
 
 * Ngoài những món quà truyền thống ra, thì ngày nay cũng không thể thiếu những món quà mang hướng hiện đại mà giới trẻ, những quí anh/ chị đang đi làm luôn thể hiện hàng ngày. Đặc biệt, là dòng sản phẩm thời trang da cá sấu cao cấp đang Hot hiện nay.
 
@@ -62,8 +65,10 @@ Cá Sấu Kiều Hưng xin gửi đến Quí anh/chị chương trình : "Quà t
 * Lưu ý: quà tặng không áp dụng cho việc giao hàng ở xa hay giảm giá. Mức giảm giá tối đa khi giao hàng là 5% - 10% tùy theo đơn hàng.
 
 ![chương trình tặng quà tết](https://bopda.net/images/image_manager/cat6/qua-tang-tet-2018-ca-sau-hoa-ca-4cb.jpg)
+
 Chương Trình Tặng Quà Tết.
 
 Quí khách có thể truy cập vào website https://casaukieuhung.com xem sản phẩm, đặt hàng sẽ có người liên hệ trao đổi trực tiếp hoặc đến ngay showroom tại 992 Trường Sa, Phường 12, Quận 03, Tp.hcm để xem và lựa chọn hàng tốt nhất, nhanh nhất và nhận quà tết liền tay.
 Một điều xin lưu ý với Quí khách hàng nếu giao hàng ở xa các tỉnh hay thành phố khác thì vui lòng đặt hàng trước ngày 10/02/2018. Vì sau thời gian đó, sẽ khó đảm bảo giao hàng tận nhà ở xa đúng thời gian đã định sẵn, dẫn đến tình trạng Quí khách nhận hàng không kịp.
+
 Xem chi tiết : [https://casaukieuhung.com/qua-tang-ban-trai-gai-y-nghia-dip-valentine-tinh-nhan-le-tet](https://casaukieuhung.com/qua-tang-ban-trai-gai-y-nghia-dip-valentine-tinh-nhan-le-tet)
